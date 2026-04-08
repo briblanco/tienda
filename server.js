@@ -20,7 +20,7 @@ app.use(cors());
 const pool= new Pool({
     user: 'postgres',
     host: 'localhost',
-    database: 'tienda.db.sql',
+    database: 'tienda',
     password: '12345678',
     port: 5432
 });
