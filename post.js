@@ -6,7 +6,7 @@ fetch("http://localhost:3000/tienda", {
         "Content-Type": 'application/json'
     },
     body: JSON.stringify({
-        username: "muffins",
-        email: "muffins@gmail.com"
+        username: "tompo",
+        email: "fabianamarti@gmail.com"
     })
 }).then(res => res.json()).then(data => console.log(data));
